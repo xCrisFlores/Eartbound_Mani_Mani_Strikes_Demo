@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Siccity.GLTFUtility.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Siccity.GLTFUtility.Editor.csproj" />
+</Solution>
